@@ -11,11 +11,11 @@ I'm a software engineer with a Java background, exploring practical AI applicati
 
 ## What I'm exploring · 探索方向
 
-- **AI Agents & MCP** — agentic systems, tool integration and human–AI collaboration.
-- **AI Engineering** — AI-assisted development, software delivery and automation.
-- **Knowledge Systems** — reusable knowledge, workflows and skills.
-- **Product Innovation** — real-world problems, independent development and practical AI products.
-- **Human Potential** — learning, career development and personal growth in the AI era.
+- **AI for Life & Work** — Using AI to solve real-world problems and improve everyday life and work.
+- **AI Agents & Tools** — Exploring prompts, agents, MCP and tools that turn ideas into practical capabilities.
+- **Knowledge & Learning** — Building a personal knowledge system and turning experience into reusable insights.
+- **AI-Native Products** — Exploring new ways to build products and experiences with AI at their core.
+- **The Future of Intelligence** — Exploring the evolution from AI toward AGI and its possibilities for humanity.
 
 ## Programming languages · 编程语言
 
