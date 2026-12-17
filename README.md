@@ -17,21 +17,12 @@ I'm a software engineer with a Java background, exploring practical AI applicati
 - **Product Innovation** — real-world problems, independent development and practical AI products.
 - **Human Potential** — learning, career development and personal growth in the AI era.
 
-## Tech stack · 技术栈
+## Programming languages · 编程语言
 
-**Core:** Java · Spring Boot · Redis · PostgreSQL · Docker
-
-**Exploring and building with:** LLMs · AI Agents · MCP · Python · TypeScript · React
-
-## Featured project · 代表项目
-
-| Project | Description |
-| --- | --- |
-| [dev-tools](https://github.com/JensenSpark/dev-tools) | Developer productivity toolkit for JSON, text comparison, logs and debugging. / 面向开发者的桌面与 Web 工具箱。 |
+Java · Python · Go · JavaScript · TypeScript
 
 ## My identities · 品牌关系
 
-- **Jensen Zhu (Jensen)** — the person behind the work.
 - **Jensen Labs** — my independent research and product-building identity.
 - **小火种AGI** — my Chinese-language personal IP exploring AI, products, business and personal growth.
 - **CodeWhite** — my earlier technical identity and the foundation of my learning journey.
